@@ -29,6 +29,6 @@ This is a simple Library Management System developed using C programming. It hel
 This project makes basic library management easy and helps users maintain book details efficiently.
 
 ## Author
-Anuja M
-Brindha S
-Prathanyaa S
+-Anuja M
+-Brindha S
+-Prathanyaa S
